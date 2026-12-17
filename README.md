@@ -6,7 +6,7 @@ Muestra los aviones que vuelan a tu alrededor sobre un radar, con las costas de 
 
 Los datos vienen de [adsb.lol](https://adsb.lol) (datos abiertos de ADS-B, **sin API key**), y se actualizan cada 6 segundos.
 
-- 📺 **Vídeo:** _(pendiente de publicar)_
+- 📺 **Vídeo:** https://youtube.com/shorts/jH03zOtzAVM
 - 🛩️ **Datos:** [adsb.lol](https://adsb.lol)
 
 ![Radar en la Tab5](icon.png)
